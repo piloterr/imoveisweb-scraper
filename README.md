@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ImoveisWeb Property API](#imoveisweb-property-api) | `/v2/imoveisweb/property` | 1 | Read one Imobiliária Aquários listing from its imoveisweb.com.br URL. price_display is rebuilt from the asking amount. |
-| [ImoveisWeb Search API](#imoveisweb-search-api) | `/v2/imoveisweb/search` | 1 | Search the Imobiliária Aquários catalog on imoveisweb.com.br. Pass a catalog name such as casas. price_display is rebuilt from the asking amount. |
+| [ImoveisWeb Property API](#imoveisweb-property-api) | `/v2/imoveisweb/property` | 100 | Read one Imobiliária Aquários listing from its imoveisweb.com.br URL. price_display is rebuilt from the asking amount. |
+| [ImoveisWeb Search API](#imoveisweb-search-api) | `/v2/imoveisweb/search` | 100 | Search the Imobiliária Aquários catalog on imoveisweb.com.br. Pass a catalog name such as casas. price_display is rebuilt from the asking amount. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Imobiliária Aquários listing from its imoveisweb.com.br URL. price_display is rebuilt from the asking amount.
 
-`GET | POST https://api.piloterr.com/v2/imoveisweb/property` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/imoveisweb/property` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -180,7 +180,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search the Imobiliária Aquários catalog on imoveisweb.com.br. Pass a catalog name such as casas. price_display is rebuilt from the asking amount.
 
-`GET | POST https://api.piloterr.com/v2/imoveisweb/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/imoveisweb/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -372,7 +372,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/imoveisweb/property` **1**, `/v2/imoveisweb/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/imoveisweb/property` **100**, `/v2/imoveisweb/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the ImoveisWeb API return?
 
