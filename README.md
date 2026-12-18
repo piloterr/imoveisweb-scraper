@@ -9,14 +9,14 @@
 The **Piloterr ImoveisWeb Scraper API** lets you extract public data from ImoveisWeb as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **ImoveisWeb Property API** — Read one Imobiliária Aquários listing from its imoveisweb.com.br URL.
-- **ImoveisWeb Search API** — Search the Imobiliária Aquários catalog on imoveisweb.com.br.
+- **ImoveisWeb Search API** — Search the Imobiliária Aquários catalog on imoveisweb.com.br: houses, apartments, lots, small farms and rentals around Extrema, with prices in BRL.
 
 Use it for property price monitoring, market analytics, investment sourcing or rental yield models.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [ImoveisWeb Property API](#imoveisweb-property-api) | `/v2/imoveisweb/property` | 100 | Read one Imobiliária Aquários listing from its imoveisweb.com.br URL. price_display is rebuilt from the asking amount. |
-| [ImoveisWeb Search API](#imoveisweb-search-api) | `/v2/imoveisweb/search` | 100 | Search the Imobiliária Aquários catalog on imoveisweb.com.br. Pass a catalog name such as casas. price_display is rebuilt from the asking amount. |
+| [ImoveisWeb Search API](#imoveisweb-search-api) | `/v2/imoveisweb/search` | 100 | Search the Imobiliária Aquários catalog on imoveisweb.com.br |
 
 ## Table of contents
 
@@ -178,7 +178,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## ImoveisWeb Search API
 
-Search the Imobiliária Aquários catalog on imoveisweb.com.br. Pass a catalog name such as casas. price_display is rebuilt from the asking amount.
+Search the Imobiliária Aquários catalog on imoveisweb.com.br: houses, apartments, lots, small farms and rentals around Extrema, with prices in BRL.
 
 `GET | POST https://api.piloterr.com/v2/imoveisweb/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
